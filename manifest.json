@@ -1,0 +1,8 @@
+{
+  "name": "Автосервис",
+  "short_name": "autoservice",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#1565C0",
+  "theme_color": "#1565C0"
+}
